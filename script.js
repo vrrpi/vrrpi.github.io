@@ -58,7 +58,7 @@ function showQuestion() {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'quiz-choice';
-    button.textContent = choice;
+    button.textContent = choice.replace(/\byawing\b/g, 'turning (yawing)');
     button.addEventListener('click', () => {
       if (answered) return;
       answered = true;
